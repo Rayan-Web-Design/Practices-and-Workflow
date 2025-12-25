@@ -1,0 +1,10 @@
+Analyze this pricing card HTML/CSS code and do the following:
+
+1. Identify and fix all layout, styling, and HTML bugs.
+2. Improve responsiveness and button interaction.
+3. Refactor the code into a clean, reusable pricing card component
+   that can accept dynamic values such as title, price, and features.
+4. Keep the solution simple using plain HTML, CSS, and minimal JavaScript if needed.
+5. Return the corrected and refactored code with clear structure and best practices.
+
+Explain briefly what was fixed and improved.
